@@ -1,0 +1,43 @@
+# Mekong Species Agent — Merry Shipmas 2026 (Fetch.ai / ASI:One)
+
+Agent chuyên gia tra cứu loài Đồng bằng sông Cửu Long, thuê được ngay trong
+ASI:One: người dùng hỏi một loài hoặc một sinh cảnh, agent tra dữ liệu cục bộ
+(10 loài, tên khoa học, sinh cảnh, sự thật) và trả checklist quan sát thực địa.
+Thực thi công cụ thật, xác định (deterministic), không cần LLM, phản hồi nhanh.
+
+**Ví dụ prompt 1 dòng:** `Sếu đầu đỏ sống ở đâu và quan sát thế nào?`
+
+## Chạy / test local (không cần tài khoản)
+
+```bash
+python3 tests/test_species_tool.py
+python3 agent.py --local-test "Cá linh sống ở đâu?"
+```
+
+## Chạy agent thật trên Agentverse / ASI:One
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env   # đặt AGENT_SEED riêng, ổn định, không commit
+python3 agent.py       # in địa chỉ agent1q... và link profile Agentverse
+```
+
+- Agent dùng uAgents + Agent Chat Protocol (ACP), gửi ChatAcknowledgement
+  ngay khi nhận tin, SLA 15 giây, mailbox bật, publish manifest.
+- Đăng ký agent trên Agentverse bằng địa chỉ agent1q... in ra; giữ nguyên
+  AGENT_SEED để địa chỉ không đổi. Indexing Agentverse → ASI:One mất 8–24 giờ.
+- Kiểm chứng handle trực tiếp: `https://asi1.ai/ai/<handle>` và prompt ví dụ ở trên.
+
+## Nộp Merry Shipmas
+
+Hạn: 23:59 20/12/2026 PT = 14:59 21/12/2026 Asia/Saigon. Nộp qua ASI:One
+submission agent (London/Bengaluru/San Francisco/New York) kèm: agent đã đăng
+ký Agentverse và tìm thấy trên ASI:One, video demo trong ASI:One, repo public
+này, giải thích vấn đề. Checklist chi tiết: `CHECKLIST.md`.
+
+## English summary
+
+A hireable ASI:One specialist that identifies Mekong Delta species from a
+curated local dataset and returns a field-observation checklist. Real
+deterministic tool execution, ACP chat protocol, immediate acknowledgement,
+15s SLA. Run tests or `--local-test` without any account.
