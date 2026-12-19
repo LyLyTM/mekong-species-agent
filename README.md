@@ -7,6 +7,15 @@ Thực thi công cụ thật, xác định (deterministic), không cần LLM, ph
 
 **Ví dụ prompt 1 dòng:** `Sếu đầu đỏ sống ở đâu và quan sát thế nào?`
 
+## Agent đã đăng ký (Agentverse / ASI:One)
+
+- Handle: `@mekong-species-agent`
+- Địa chỉ agent: `agent1qdrdrcjvzksvlm0rchagjqpaaj3xng3g3z4m963k7jr2nwt0dy4l7txsh5k`
+- Agentverse profile: https://agentverse.ai/agents/details/agent1qdrdrcjvzksvlm0rchagjqpaaj3xng3g3z4m963k7jr2nwt0dy4l7txsh5k/profile
+- Trạng thái kiểm tra 04:11–04:15 20/12/2026: Active, ASI Available, Hosted,
+  ACP v0.3.0, uptime 100%. ASI:One indexing có thể mất 8–24 giờ.
+- Tags: `tag:innovationlab` `tag:hackathon`
+
 ## Chạy / test local (không cần tài khoản)
 
 ```bash
