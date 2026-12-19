@@ -12,8 +12,10 @@ Thực thi công cụ thật, xác định (deterministic), không cần LLM, ph
 - Handle: `@mekong-species-agent`
 - Địa chỉ agent: `agent1qdrdrcjvzksvlm0rchagjqpaaj3xng3g3z4m963k7jr2nwt0dy4l7txsh5k`
 - Agentverse profile: https://agentverse.ai/agents/details/agent1qdrdrcjvzksvlm0rchagjqpaaj3xng3g3z4m963k7jr2nwt0dy4l7txsh5k/profile
-- Trạng thái kiểm tra 04:11–04:15 20/12/2026: Active, ASI Available, Hosted,
-  ACP v0.3.0, uptime 100%. ASI:One indexing có thể mất 8–24 giờ.
+- Trạng thái kiểm tra 06:07–06:13 20/12/2026: Agentverse Active, ASI
+  Available, Hosted. Hồ sơ ASI:One mở được theo địa chỉ agent:
+  https://asi1.ai/ai/agent1qdrdrcjvzksvlm0rchagjqpaaj3xng3g3z4m963k7jr2nwt0dy4l7txsh5k
+  (link theo handle và tìm @mention chưa khớp tại thời điểm kiểm tra).
 - Tags: `tag:innovationlab` `tag:hackathon`
 
 ## Chạy / test local (không cần tài khoản)
