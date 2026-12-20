@@ -2,10 +2,16 @@
 
 Agent chuyên gia tra cứu loài Đồng bằng sông Cửu Long, thuê được ngay trong
 ASI:One: người dùng hỏi một loài hoặc một sinh cảnh, agent tra dữ liệu cục bộ
-(10 loài, tên khoa học, sinh cảnh, sự thật) và trả checklist quan sát thực địa.
+(11 loài, tên khoa học, sinh cảnh, sự thật) và trả checklist quan sát thực địa.
 Thực thi công cụ thật, xác định (deterministic), không cần LLM, phản hồi nhanh.
 
 **Ví dụ prompt 1 dòng:** `Sếu đầu đỏ sống ở đâu và quan sát thế nào?`
+English works too — replies mirror your language (v2, from tester feedback):
+`Where does the Mekong giant catfish live?`
+
+> **Try it:** open the Agentverse / ASI:One links below **in a new tab**.
+> Embedded previews refuse to connect (agentverse.ai blocks framing), so an
+> in-page preview may look broken even though the agent is live.
 
 ## Agent đã đăng ký (Agentverse / ASI:One)
 
