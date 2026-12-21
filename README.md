@@ -13,6 +13,8 @@ English works too — replies mirror your language (v2, from tester feedback):
 > Embedded previews refuse to connect (agentverse.ai blocks framing), so an
 > in-page preview may look broken even though the agent is live.
 
+**Demo video (60s):** [demo-60s.mp4](demo-60s.mp4) — captioned walkthrough of species lookup, habitat search, and field checklists.
+
 ## Agent đã đăng ký (Agentverse / ASI:One)
 
 - Handle: `@mekong-species-agent`
